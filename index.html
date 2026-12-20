@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GitHub Pages 測試</title>
+  <style>
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center;
+      font-family: system-ui, sans-serif; text-align: center; padding: 24px;
+      background: linear-gradient(135deg, #fff1f2, #fecdd3); color: #881337;
+    }
+    button {
+      border: 0; border-radius: 999px; padding: 16px 30px;
+      background: #e11d48; color: white; font-size: 20px;
+      font-weight: bold; cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>🎉 上架成功！</h1>
+    <p>按下面的按鈕，測試英文語音能不能播放。</p>
+    <button onclick="speak()">🔊 播放單字：apple</button>
+  </main>
+  <script>
+    function speak() {
+      const utterance = new SpeechSynthesisUtterance('apple');
+      utterance.lang = 'en-US';
+      utterance.rate = 0.85;
+      speechSynthesis.speak(utterance);
+    }
+  </script>
+</body>
+</html>
